@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angelito Bustos | Brand Architect & Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Work+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --accent: #ff3e00; /* Energetic red-orange */
+            --gray: #f4f4f4;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background-color: var(--bg); 
+            color: var(--text); 
+            font-family: 'Work Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+
+        /* --- Minimal Navigation --- */
+        nav { 
+            height: 100px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            border-bottom: 1px solid #eee;
+        }
+        .logo { font-family: 'Syncopate', sans-serif; font-weight: 700; font-size: 1.2rem; letter-spacing: -1px; }
+
+        /* --- Hero Section --- */
+        .hero { padding: 120px 0; }
+        .hero h1 { 
+            font-family: 'Syncopate', sans-serif; 
+            font-size: clamp(2.5rem, 8vw, 6rem); 
+            line-height: 0.9; 
+            text-transform: uppercase;
+            margin-bottom: 40px;
+        }
+        .hero p { font-size: 1.5rem; max-width: 600px; font-weight: 300; color: #666; }
+
+        /* --- Portfolio Gallery --- */
+        .gallery { 
+            display: grid; 
+            grid-template-columns: repeat(12, 1fr); 
+            gap: 20px; 
+            padding-bottom: 100px;
+        }
+
+        .item { position: relative; background: var(--gray); overflow: hidden; margin-bottom: 40px; }
+        .item img { width: 100%; display: block; transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .item:hover img { transform: scale(1.05); }
+
+        .item-info { padding: 20px 0; }
+        .item-info h3 { font-family: 'Syncopate', sans-serif; font-size: 1rem; margin-bottom: 5px; }
+        .item-info span { font-size: 0.8rem; color: #888; text-transform: uppercase; letter-spacing: 1px; }
+
+        /* Grid sizing */
+        .large { grid-column: span 8; }
+        .small { grid-column: span 4; }
+        .full { grid-column: span 12; }
+
+        /* --- Services --- */
+        .services { background: var(--text); color: #fff; padding: 100px 0; }
+        .service-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+        .service-card h2 { color: var(--accent); font-family: 'Syncopate', sans-serif; margin-bottom: 20px; }
+
+        @media (max-width: 768px) {
+            .large, .small { grid-column: span 12; }
+            .hero h1 { font-size: 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <nav>
+        <div class="logo">Angelito James Bustos.</div>
+        <a href="https://drive.google.com/drive/folders/1p3d35FfqilMvornTKoB4pdQLuYX6tcei?usp=sharing">
+        <div style="font-weight: 600;">PORTFOLIO — 2026</div> </a>
+    </nav>
+
+    <header class="hero">
+        <h1>Brand<br><span style="color: var(--accent);">Architect.</span></h1>
+        <p>I design visual identities and strategic systems that turn emerging startups into household names.</p>
+    </header>
+
+    <main class="gallery">
+        <div class="item large">
+            <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?auto=format&fit=crop&w=1200&q=80" alt="Identity Design">
+            <div class="item-info">
+                <h3>Visual Identity: Nexus Lab</h3>
+                <span>Brand Architecture / Strategy</span>
+            </div>
+        </div>
+
+        <div class="item small">
+        <a href="https://drive.google.com/drive/folders/1p3d35FfqilMvornTKoB4pdQLuYX6tcei?usp=sharing"> <strong> MY OUTPUT </strong></a>
+            <a href="https://drive.google.com/drive/folders/1p3d35FfqilMvornTKoB4pdQLuYX6tcei?usp=sharing"><img src="sidepicture.png" alt="Graphic Design"> </a>
+            <div class="item-info">
+                <h3>Editorial Mastery</h3>
+                <span>Graphic Design / Print</span>
+            </div>
+        </div>
+
+        <div class="item full">
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1400&q=80" alt="Digital Art">
+            <div class="item-info">
+                <h3>Future Archetype</h3>
+                <span>Graphic Art / Concept Design</span>
+            </div>
+        </div>
+    </main>
+</div>
+
+<section class="services">
+    <div class="container">
+        <div class="service-list">
+            <div class="service-card">
+                <h2>01. Strategy</h2>
+                <p>Developing the core brand architecture, naming conventions, and positioning for long-term growth.</p>
+            </div>
+            <div class="service-card">
+                <h2>02. Design</h2>
+                <p>Crafting logos, typography systems, and color palettes that evoke emotional resonance.</p>
+            </div>
+            <div class="service-card">
+                <h2>03. Execution</h2>
+                <p>High-fidelity graphic art for digital campaigns, social media, and physical environments.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
